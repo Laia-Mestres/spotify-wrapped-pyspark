@@ -76,6 +76,8 @@ The code uses Catalan identifiers because the course was taught in Catalan. Here
 
 ## How to run
 
+Requirements: Python 3.9+ and Java 17+.
+
 ```bash
 pip install pyspark jupyter
 jupyter notebook spotify_wrapped.ipynb
